@@ -1,0 +1,5 @@
+numeros = input("Introduce los numeros ganadores separados por comas: ")
+lista = [int(num) for num in numeros.split(",")]
+
+lista.sort()
+print("Numeros ordenados:", lista)

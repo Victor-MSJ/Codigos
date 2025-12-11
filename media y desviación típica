@@ -1,0 +1,10 @@
+numeros = input("Introduce numeros separados por comas: ")
+lista = [float(n) for n in numeros.split(",")]
+
+media = sum(lista) / len(lista)
+
+varianza = sum((x - media) ** 2 for x in lista) / len(lista)
+desviacion = varianza ** 0.5
+
+print("Media:", media)
+print("Desviacion tipica:", desviacion)

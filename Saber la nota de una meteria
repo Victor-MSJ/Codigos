@@ -1,0 +1,15 @@
+asignaturas = []
+notas = []
+
+cantidad = int(input("¿cuantas asignaturas quieres ingresar? "))
+
+for i in range(cantidad):
+    materia = input(f"Escribe la asignatura #{i+1}: ")
+    asignaturas.append(materia)
+
+for materia in asignaturas:
+    nota = input(f"¿Qué nota sacaste en {materia}? ")
+    notas.append(nota)
+
+for materia, nota in zip(asignaturas, notas):
+    print(f"En {materia} has sacado {nota}")
